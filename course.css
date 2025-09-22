@@ -1,0 +1,10 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+:root{
+    --primary:#e52165;
+    --primary-light:#e521668a;
+    --secondary:#0d1137;
+    --secondary-light:#0d1137be
+}
